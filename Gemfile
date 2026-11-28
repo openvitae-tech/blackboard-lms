@@ -2,7 +2,7 @@
 
 source 'https://rubygems.org'
 
-ruby "~> 4.0.6"
+ruby '~> 4.0.6'
 
 gem 'cgi'
 gem 'connection_pool', '~> 2.5'
