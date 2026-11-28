@@ -324,7 +324,11 @@ GEM
     parser (3.3.8.0)
       ast (~> 2.4.1)
       racc
-    pg (1.5.6)
+    pg (1.7.0)
+    pg (1.7.0-aarch64-linux)
+    pg (1.7.0-arm64-darwin)
+    pg (1.7.0-x86_64-darwin)
+    pg (1.7.0-x86_64-linux)
     phonelib (0.10.11)
     pp (0.6.4)
       prettyprint
@@ -644,7 +648,7 @@ DEPENDENCIES
   yard
 
 RUBY VERSION
-   ruby 4.0.6p0
+   ruby 4.0.9p0
 
 BUNDLED WITH
    2.5.18
