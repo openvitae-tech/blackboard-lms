@@ -34,6 +34,7 @@ module UiHelper
   include ViewComponent::ChipComponent
   include ViewComponent::ProgressComponent
   include ViewComponent::ProfileIconComponent
+  include ViewComponent::SidebarItemComponent
   include ViewComponent::AccordionComponent
   include ViewComponent::WizardStepsComponent
 end

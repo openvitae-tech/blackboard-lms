@@ -235,7 +235,9 @@ class CoursesController < ApplicationController
   def set_course_active_nav
     @active_nav = if %w[index explore continue complete].include?(action_name)
                     'explore'
-                  elsif action_name == 'manage' || params[:mode] == Program::MANAGER_MODE
+                  elsif action_name == 'manage'
+                    current_user.privileged_user? ? 'content' : 'courses'
+                  elsif params[:mode] == Program::MANAGER_MODE
                     'content'
                   else
                     'courses'

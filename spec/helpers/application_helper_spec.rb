@@ -35,21 +35,21 @@ RSpec.describe ApplicationHelper, type: :helper do
     end
   end
 
-  describe '#sidebar_active' do
+  describe '#sidebar_active?' do
     before { helper.define_singleton_method(:active_nav) { @active_nav } }
 
-    it 'returns item-selected when active_nav matches page' do
+    it 'returns true when active_nav matches page' do
       assign(:active_nav, 'courses')
-      expect(helper.sidebar_active('courses')).to eq('item-selected')
+      expect(helper.sidebar_active?('courses')).to be(true)
     end
 
-    it 'returns nil when active_nav does not match page' do
+    it 'returns false when active_nav does not match page' do
       assign(:active_nav, 'courses')
-      expect(helper.sidebar_active('programs')).to be_nil
+      expect(helper.sidebar_active?('programs')).to be(false)
     end
 
-    it 'returns nil when active_nav is not set' do
-      expect(helper.sidebar_active('courses')).to be_nil
+    it 'returns false when active_nav is not set' do
+      expect(helper.sidebar_active?('courses')).to be(false)
     end
   end
 end

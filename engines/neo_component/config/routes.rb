@@ -27,6 +27,7 @@ NeoComponents::Engine.routes.draw do
     get :chip, to: 'chips#index'
     get :progress, to: 'progress#index'
     get :profile_icon, to: 'profile_icon#index'
+    get :sidebar_items, to: 'sidebar_items#index'
     get :accordions, to: 'accordions#index'
     get :carousels, to: 'carousels#index'
     get :cards, to: 'cards#index'

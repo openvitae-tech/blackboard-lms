@@ -58,8 +58,8 @@ module ApplicationHelper
     resource.persisted? ? 'Update' : 'Create'
   end
 
-  def sidebar_active(page)
-    'item-selected' if active_nav == page
+  def sidebar_active?(page)
+    active_nav.present? && active_nav == page
   end
 
   def duration_in_words(duration)

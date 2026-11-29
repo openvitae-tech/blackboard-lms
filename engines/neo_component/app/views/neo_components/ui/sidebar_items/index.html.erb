@@ -1,0 +1,12 @@
+<div class="my-6">
+  <%= render "shared/components/back_button", back_link: ui_components_path %>
+</div>
+<%= h3_component(text: "Sidebar item Component") %>
+
+<%= doc_section_component(title: "Default and active sidebar items") do %>
+  <ul class="flex flex-col gap-1 w-72 bg-primary-light-100 px-3 py-3">
+    <%= sidebar_item_component(label: 'Dashboard', url: '#', icon_name: 'chart-bar') %>
+    <%= sidebar_item_component(label: 'Courses', url: '#', icon_name: 'book-open', active: true) %>
+    <%= sidebar_item_component(label: 'Support', url: '#', icon_name: 'question-mark-circle') %>
+  </ul>
+<% end %>

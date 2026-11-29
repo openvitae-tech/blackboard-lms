@@ -569,6 +569,21 @@ profile_icon_component(
 
 ---
 
+## Sidebar
+
+### `sidebar_item_component`
+Renders one `<li>` navigation entry for the app sidebar. Place it inside a `<ul>`.
+```ruby
+sidebar_item_component(
+  label:,                 # visible text
+  url:,                   # link target
+  icon_name:,             # heroicon name, e.g. 'book-open'
+  active: false           # true highlights the item as the current page
+)
+```
+
+---
+
 ## Carousel
 
 ### `carousel_component`

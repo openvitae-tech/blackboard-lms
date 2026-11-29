@@ -29,5 +29,21 @@ RSpec.describe CoursesController, type: :controller do
         expect(assigns(:active_nav)).to eq('courses')
       end
     end
+
+    context 'when an admin opens the manage page' do
+      it 'sets @active_nav to courses' do
+        get :manage
+        expect(assigns(:active_nav)).to eq('courses')
+      end
+    end
+
+    context 'when a manager opens the manage page' do
+      let(:user) { create(:user, :manager) }
+
+      it 'sets @active_nav to content' do
+        get :manage
+        expect(assigns(:active_nav)).to eq('content')
+      end
+    end
   end
 end
