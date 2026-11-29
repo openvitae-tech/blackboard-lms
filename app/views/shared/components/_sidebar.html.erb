@@ -51,7 +51,7 @@
               nav_key: 'content_studio',
               url: content_studio.root_path,
               icon_name: 'bolt',
-              label: 'Content Studio' %>
+              label: t('content_studio.sidebar.label') %>
         <% end %>
         <% if policy(:learning_partner).show? %>
           <%= render 'shared/components/sidebar_item',
@@ -65,7 +65,7 @@
               nav_key: 'settings',
               url: settings_path,
               icon_name: 'rectangle-group',
-              label: t('sidebar.assets') %>
+              label: t('sidebar.settings') %>
         <% end %>
         <% unless current_user.is_admin? %>
           <li class="flex items-center gap-1 pt-5 pb-1 px-5">
